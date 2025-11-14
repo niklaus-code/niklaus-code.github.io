@@ -1,0 +1,61 @@
+<!DOCTYPE html><html lang="en"><head><meta http-equiv="content-type" content="text/html; charset=utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" name="viewport"><meta content="yes" name="apple-mobile-web-app-capable"><meta content="black-translucent" name="apple-mobile-web-app-status-bar-style"><meta content="telephone=no" name="format-detection"><meta name="description" content=""><title>c++ | Niklaus</title><link rel="stylesheet" type="text/css" href="/css/style.css?v=1.0.0"><link rel="stylesheet" type="text/css" href="https://unpkg.com/normalize.css"><link rel="stylesheet" type="text/css" href="https://unpkg.com/purecss/build/pure-min.css"><link rel="stylesheet" type="text/css" href="https://unpkg.com/purecss/build/grids-responsive-min.css"><link rel="stylesheet" href="https://unpkg.com/font-awesome@4.7.0/css/font-awesome.min.css"><script type="text/javascript" src="https://unpkg.com/jquery/dist/jquery.min.js"></script><link rel="icon" mask="" sizes="any" href="/favicon.ico"><link rel="Shortcut Icon" type="image/x-icon" href="/favicon.ico"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="apple-touch-icon-precomposed" href="/apple-touch-icon.png"><script type="text/javascript" src="https://unpkg.com/clipboard/dist/clipboard.min.js"></script><script type="text/javascript" src="https://unpkg.com/toastr/build/toastr.min.js"></script><link rel="stylesheet" href="https://unpkg.com/toastr/build/toastr.min.css"><meta name="generator" content="Hexo 7.3.0"></head><body><div class="body_container"><div id="header"><div class="site-name"><h1 class="hidden">c++</h1><a id="logo" href="/.">Niklaus</a><p class="description"></p></div><div id="nav-menu"><a class="current" href="/."><i class="fa fa-home"> Home</i></a><a href="/suisuinian/"><i class="fa fa-rss"> 碎碎念</i></a><a href="/archives/"><i class="fa fa-archive"> Archive</i></a><a href="/about/"><i class="fa fa-user"> About</i></a></div></div><div class="pure-g" id="layout"><div class="pure-u-1 pure-u-md-3-4"><div class="content_container"><div class="post"><h1 class="post-title">c++</h1><div class="post-meta">2024-07-17</div><div class="post-content"><ul>
+<li><p>extern 存储类用于提供一个全局变量的引用，全局变量对所有的程序文件都是可见的。当您使用 ‘extern’ 时，对于无法初始化的变量，会把变量名指向一个之前定义过的存储位置</p>
+</li>
+<li><p>register 用于定义寄存器变量，表示该变量被频繁使用，可以存储在CPU的寄存器中，以提高程序的运行效率。</p>
+</li>
+<li><p>static 用于定义静态变量，表示该变量的作用域仅限于当前文件或当前函数内，不会被其他文件或函数访问</p>
+</li>
+<li><p>const 定义常量，表示该变量的值不能被修改。。</p>
+</li>
+<li><p>在 C++ 中，需要一个数据对象为整个类而非某个对象服务,同时又力求不破坏类的封装性,即要求此成员隐藏在类的内部，对外不可见时，可将其定义为静态数据。</p>
+</li>
+<li><p>“program”: “&#x2F;root&#x2F;c_socket&#x2F;socket&#x2F;a.out”</p>
+</li>
+<li><p>C 库函数 void *memset(void *str, int c, size_t n) 复制字符 c（一个无符号字符）到参数 str 所指向的字符串的前 n 个字符。</p>
+</li>
+<li><p>assert宏的原型定义在&lt;assert.h&gt;中，其作用是先计算表达式expression的值为假(即为0),那么它就先向stderr打印一条出错信息，然后通过条用abort来终止程序；</p>
+</li>
+<li><p>在了解extern之前首先要知道C++中得单定义规则。所谓的单定义规则（One Definition Rule,ODR）是指变量只能有一次定义。为了满足这种需求，c++提供了两种变量声明。一种是定义声明（defining declaration）简称定义，它给变量分配内存空间；另外一种是引&gt;用声明</p>
+</li>
+<li><p>warning: implicit declaration of function ‘printf # include &lt;stdio.h&gt;</p>
+</li>
+<li><p>没有引入 stdio.h</p>
+</li>
+<li><p>redir.c:18:1: error: stray ‘\343’ in program</p>
+</li>
+<li><p>有中文字符</p>
+</li>
+<li><p>typedef 定义一个类型</p>
+</li>
+<li><p>std::  是个名称空间标示符，C++标准库中的函数或者对象都是在命名空间std中定义的，所以我们要使用标准函数库中的函数或对象都要使用std来限定。</p>
+</li>
+<li><p>对象count是标准函数库所提供的对象，而标准库在名字空间中被指定为std，所以在使用cout的时候要加上std：：<br>这样编译器就会明白我们调用的cout是名字空间std中的cout。</p>
+</li>
+<li><p>C++中引入了命名空间，所谓命名空间就是一个可以由用户自己定义的作用域，<br>在不同的作用域中可以定义相同名字的变量，互不干扰，系统能够区分它们。</p>
+</li>
+<li><h4 id="void-类型-函数返回为空-函数参数为空-指针指向void"><a href="#void-类型-函数返回为空-函数参数为空-指针指向void" class="headerlink" title="void 类型  函数返回为空  函数参数为空  指针指向void"></a>void 类型  函数返回为空  函数参数为空  指针指向void</h4></li>
+<li><p>当函数不需要返回值值时，必须使用void限定，这就是我们所说的第一种情况。例如：void func（int a,char *b）</p>
+</li>
+<li><p>当函数不允许接受参数时，必须使用void限定，这就是我们所说的第二种情况。例如：int func(void)。</p>
+</li>
+<li><p>void 指针可以指向任意类型的数据</p>
+</li>
+<li><p>static 编译器在程序的生命周期内保持局部变量的存在，不需要每次他进入<br>和离开作用域时进行创建和销毁</p>
+</li>
+<li><p>namespace  定义一个范围， 不同范围内  变量名称可以重复，<br>类似于不同文件夹下面的重名文件</p>
+</li>
+<li><h4 id="在-C-语言中，可以采用命令-define-来定义宏。"><a href="#在-C-语言中，可以采用命令-define-来定义宏。" class="headerlink" title="在 C 语言中，可以采用命令 #define 来定义宏。"></a>在 C 语言中，可以采用命令 #define 来定义宏。</h4></li>
+<li><p>该命令允许把一个名称指定成任何所需的文本</p>
+</li>
+<li><p>例如一个常量值或者一条语句。在定义了宏之后，无论宏名称出现在源代码的何处，预处理器都会把它用定义时指定的文本替换掉。</p>
+</li>
+<li><p>#define 和 #include 一样，也是以“#”开头的。凡是以“#”开头的均为预处理指令，#define也不例外</p>
+</li>
+<li><p>#define 的功能是将标识符定义为其后的常量。一经定义，程序中就可以直接用标识符来表示这个常量</p>
+</li>
+<li><p>变量名表示的是一个变量，但宏名表示的是一个常量。可以给变量赋值，但绝不能给常量赋值。</p>
+</li>
+<li><p>宏定义最大的好处是“方便程序的修改”。使用宏定义可以用宏代替一个在程序中经常使用的常量。注意，是“经常”使用的。这样，当需要改变这个常量的值时，就不需要对整个程序一个一个进行修改，只需修改宏定义中的常量即可</p>
+</li>
+</ul>
+</div><div class="tags"><ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/c/" rel="tag">c++</a></li></ul></div><div class="post-nav"><a class="pre" href="/2024/07/17/nginx/">Nginx日志过滤</a><a class="next" href="/2024/07/17/python/">python</a></div></div></div></div><div class="pure-u-1-4 hidden_mid_and_down"><div id="sidebar"><div class="widget"><form class="search-form" action="//www.google.com/search" method="get" accept-charset="utf-8" target="_blank"><input type="text" name="q" maxlength="20" placeholder="Search"/><input type="hidden" name="sitesearch" value="http://example.com"/></form></div><div class="widget"><div class="author-info"><a class="info-avatar" href="/about/" title="About"><img class="nofancybox" src="/img/avatar.png"/></a><p>凛冬将至</p><a class="info-icon" href="https://mail.qq.com" title="1309584951@qq.com" target="_blank" style="margin-inline:5px"> <i class="fa fa-envelope-square" style="margin-inline:5px"></i></a><a class="info-icon" href="https://github.com/niklaus-code" title="https://github.com/niklaus-code" target="_blank" style="margin-inline:5px"> <i class="fa fa-github-square" style="margin-inline:5px"></i></a></div></div><div class="widget"><div class="widget-title"><i class="fa fa-star-o"> Tags</i></div><div class="tagcloud"><a href="/tags/ceph/" style="font-size: 15px;">ceph</a> <a href="/tags/%E8%BF%90%E7%BB%B4/" style="font-size: 15px;">运维</a> <a href="/tags/%E5%A4%A7%E6%A8%A1%E5%9E%8B/" style="font-size: 15px;">大模型</a> <a href="/tags/c/" style="font-size: 15px;">c++</a> <a href="/tags/%E4%BA%91%E8%AE%A1%E7%AE%97/" style="font-size: 15px;">云计算</a> <a href="/tags/%E5%89%8D%E7%AB%AF/" style="font-size: 15px;">前端</a> <a href="/tags/nginx/" style="font-size: 15px;">nginx</a> <a href="/tags/python/" style="font-size: 15px;">python</a> <a href="/tags/vim/" style="font-size: 15px;">vim</a> <a href="/tags/%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%AE%89%E5%85%A8/" style="font-size: 15px;">服务器安全</a></div></div><div class="widget"><div class="widget-title"><i class="fa fa-file-o"> Recent</i></div><ul class="post-list"><li class="post-list-item"><a class="post-list-link" href="/2025/11/07/gitlab+jenkins/">gitlab+jenkins</a></li><li class="post-list-item"><a class="post-list-link" href="/2025/09/18/%E5%A6%82%E4%BD%95%E9%80%9A%E8%BF%87%E4%BB%A3%E7%90%86%E8%AE%A9Docker%E6%8B%89%E5%8F%96%E5%9B%BD%E5%A4%96%E9%95%9C%E5%83%8F/">如何通过代理让Docker拉取国外镜像</a></li><li class="post-list-item"><a class="post-list-link" href="/2025/02/06/node-saas/">node-saas</a></li><li class="post-list-item"><a class="post-list-link" href="/2024/11/12/vim%E6%93%8D%E4%BD%9C%E9%9B%86%E9%94%A6/">vim 操作集锦</a></li><li class="post-list-item"><a class="post-list-link" href="/2024/10/22/cloud-init/">使用cloud-init初始化云主机密码</a></li><li class="post-list-item"><a class="post-list-link" href="/2024/09/29/wps-ppt-table/">wps-ppt 表格插入斜线</a></li><li class="post-list-item"><a class="post-list-link" href="/2024/07/19/%E7%AE%80%E8%BF%B0%E7%94%A8%E6%88%B7%E6%80%81%E6%96%87%E4%BB%B6%E7%B3%BB%E7%BB%9F%E9%80%BB%E8%BE%91/">基于cgofuse的跨平台文件系统</a></li><li class="post-list-item"><a class="post-list-link" href="/2024/07/19/%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%AE%89%E5%85%A8/">服务器安全</a></li><li class="post-list-item"><a class="post-list-link" href="/2024/07/17/%E5%9F%9F%E5%90%8D%E8%A7%A3%E6%9E%90%E5%B9%B6%E6%9B%BF%E6%8D%A2dns%E6%9C%8D%E5%8A%A1%E5%99%A8/">域名解析并替换dns服务器</a></li><li class="post-list-item"><a class="post-list-link" href="/2024/07/17/ai_%E5%BE%AE%E8%B0%83/">大模型微调</a></li></ul></div><div class="widget"><div class="widget-title"><i class="fa fa-external-link"> Links</i></div><ul></ul><a href="http://45.128.222.57:81" title="Ugly Avatar" target="_blank">Ugly Avatar</a></div></div></div><div class="pure-u-1 pure-u-md-3-4"><div id="footer">Copyright © 2025 <a href="/." rel="nofollow">Niklaus.</a></div><!--  |  Powered by--><!--  a(rel='nofollow', target='_blank', href='https://hexo.io')  Hexo.--><!--  a(rel='nofollow', target='_blank', href='https://github.com/tufu9441/maupassant-hexo')  Theme--><!--  |  by--><!--  a(rel='nofollow', target='_blank', href='https://github.com/pagecho')  Cho.--></div></div><a class="show" id="rocket" href="#top"></a><script type="text/javascript" src="/js/totop.js?v=1.0.0" async></script><script type="text/javascript" src="https://unpkg.com/@fancyapps/fancybox/dist/jquery.fancybox.min.js" async></script><script type="text/javascript" src="/js/fancybox.js?v=1.0.0" async></script><link rel="stylesheet" type="text/css" href="https://unpkg.com/@fancyapps/fancybox/dist/jquery.fancybox.min.css"><script type="text/javascript" src="/js/copycode.js?v=1.0.0" successtext="Copy Successed!"></script><link rel="stylesheet" type="text/css" href="/css/copycode.css?v=1.0.0"><script type="text/javascript" src="/js/codeblock-resizer.js?v=1.0.0"></script><script type="text/javascript" src="/js/smartresize.js?v=1.0.0"></script></div></body></html>
